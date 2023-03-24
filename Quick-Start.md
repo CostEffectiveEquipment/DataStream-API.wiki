@@ -1,7 +1,7 @@
-This quickstart assumes some coding experience and familiarity with HTTP requests. The goal is to provide an easy route to start controling the tool remotely, and familize yourself with the process. Examples used here will use python 3, with the requests package installed. 
+This quick-start assumes some coding experience and familiarity with HTTP requests. The goal is to provide an easy route to start controlling the tool remotely, and familiarize yourself with the process. Examples used here will use python 3, with the requests package installed. 
 
 # Step 1 Logging Into The Tool.
-To access most commands on a tool, you must be logged in to the tool. When submitting a login, the tool will reply with a session ID cookie that will validate your status going forward. The requests package in python automatically hands the cookies for us.
+To access most commands on a tool, you must be logged in to the tool. When submitting a login, the tool will reply with a session ID cookie that will validate your status going forward. The requests package in python automatically handles the cookies for us.
 ``` python
 import json # json library to handle json formats when needed
 import requests # requests library to send http requests to the tool
@@ -28,7 +28,7 @@ if(postResponse.status_code == 403): # Check to see if login was successful
   
 ```
 # Step 2 Gaining Local Presence
-To run recipes and other commands on your tool, you will need to gain local presence. This is achieved by requesting control, then pressing the lcoal presence button on the front of the tool. You will retain local presence until someone else takes it, or the tool is power cycled.
+To run recipes and other commands on your tool, you will need to gain local presence. This is achieved by requesting control, then pressing the local presence button on the front of the tool. You will retain local presence until someone else takes it, or the tool is power cycled.
 ``` python
 response = httpSess.get(ip + '/api/control/query') # Getting the current status of the tool
 responseJson = response.json() # Converting the recieved json text into a python dictionary
