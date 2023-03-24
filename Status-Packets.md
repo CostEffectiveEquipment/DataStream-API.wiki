@@ -15,7 +15,7 @@
 * timeRemaining
     * Number: Estimated time (s) remaining for current process
 * timeElapsed
-    * Number: Elasped time (s) of current process
+    * Number: Elapsed time (s) of current process
 * processStep
     * Number: Current process step
 * iterationNumber
@@ -25,7 +25,7 @@
 * waitingOnPreconditions
     * Boolean: true if waiting for recipe preconditions to be satisfied
 * currentValues
-    * Dictonary: See [[Indications | #indications]]
+    * Dictionary: See [[Indications | #indications]]
 * inControl
     * Boolean: true if current session has local control
 * controlChanging
@@ -33,7 +33,7 @@
 * requestingControl
     * Boolean: true if current session is requesting local control
 * pendingAction
-    * Dictonary: contains info on current pending action (verify format, and such)
+    * Dictionary: contains info on current pending action (verify format, and such)
 * secondsWaitingOnAction
     * Number: time waiting for response
 * mediaInstalled
@@ -65,7 +65,7 @@ Certain hardware values are included in each status packet, depending on tool ty
     * Boolean: If the device is enabled.
 
 ## Example Indication
-Below is an example indication in json format. A complete list for a specific tool type can be in the github repository.
+Below is an example indication in json format. A complete list for a specific tool type can be found in the GitHub repository.
 ```
 {
      # The key used in current values to access the value
@@ -99,7 +99,7 @@ Below is an example indication in json format. A complete list for a specific to
   }
   
 ```
-A couple of the 'type' values can lead to somewhat unqiue interactions. A multiselect type means active values will be in a list, with the "map" key of the indication mapping the values to a human friendly name (dispenses for spinners are an example of this), but are generally a numeric list of multiple interfaces. As well, a string type will have a map with keys that map to more human-friendly labels (see bake plate "plate" indication)<br>
+A couple of the 'type' values can lead to somewhat unique interactions. A multiselect type means active values will be in a list, with the "map" key of the indication mapping the values to a human friendly name (dispenses for spinners are an example of this), but are generally a numeric list of multiple interfaces. As well, a string type will have a map with keys that map to more human-friendly labels (see bake plate "plate" indication)<br>
 
 A shouldNotInclude tolerance means to generate a warning/error if the given value is in the list.
 ## Spin Coater Indications 
