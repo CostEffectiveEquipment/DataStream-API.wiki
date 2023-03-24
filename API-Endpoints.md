@@ -1,9 +1,9 @@
 # A Note on the API and Recommendations:
 When trying to debug programs using this API, we recommend using a browser with network debugging capabilities (such as [[https://developer.chrome.com/docs/devtools/network/]]) to inspect the network activity used by our web interface. This should provide many examples of how data is being sent and how to format responses sent to and from the interface.<br>
 
-When doing error checking, it is worth noting that most of our endpoints redirect to the login page if permissions for your session aren't sufficent (or you aren't logged in). In some cases it may not be sufficent to simply check the status code for 200 for success, especially if your library automatically redirects. 
+When doing error checking, it is worth noting that most of our endpoints redirect to the login page if permissions for your session aren't sufficient (or you aren't logged in). In some cases it may not be sufficient to simply check the status code for 200 for success, especially if your library automatically redirects. 
 
-# Authenication API 
+# Authentication API 
 How to log in, post a json named 'data' with username and password keys to /auth/login<br>
 ## Login
 Logs in the the specified user. Will return a 403 response code if login fails.<br>
@@ -200,7 +200,7 @@ This endpoint returns a zip file with all logs from a day in the specified forma
 **Required Submission Data**: timestamp = "MM/DD/YYYY hh:mm" formatted date, format = format to download, generally '.json' or .'xlsx'<br>
 
 ## screenshot
-This endpoint captures the current local display, and returns it as a png file. <br>
+This endpoint captures the current local display and returns it as a png file. <br>
 **Endpoint**: /api/logging/screenshot<br>
 **Request Type**: GET<br>
 **Required Permission**: logged in with Log Exporting permissions<br>
