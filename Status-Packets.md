@@ -103,9 +103,9 @@ A couple of the 'type' values can lead to somewhat unique interactions. A multis
 
 A shouldNotInclude tolerance means to generate a warning/error if the given value is in the list.
 ## Spin Coater Indications 
-Refer to (link to indications file) for indications. 
+Refer to [Spin Coater Indications](https://github.com/CostEffectiveEquipment/DataStream-API/blob/main/Indications/Spin%20Coater%20Indications.json) for indications. 
 ## Bake Plate Indications
-Refer to (link to indications file) for indications. 
+Refer to [Bake Plate Indications](https://github.com/CostEffectiveEquipment/DataStream-API/blob/main/Indications/Bake%20Plate%20Indications.json) for indications) for indications. 
 
 ## Example Packet
 ```
