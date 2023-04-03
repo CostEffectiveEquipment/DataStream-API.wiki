@@ -2,23 +2,23 @@ Our recommended way to create a recipe is to use our tool's GUI to create an adv
 
 # Keys present in recipe json
 * type (required for manual commands)
-    * String: Should be 'recipe' or 'manual'. Its preferred to use 'recipe' in recipes and 'manual' in manual commands, but either function in both cases. Manual types will not generate logs, while recipe types will.
+    * **String**: Should be 'recipe' or 'manual'. Its preferred to use 'recipe' in recipes and 'manual' in manual commands, but either function in both cases. Manual types will not generate logs, while recipe types will.
 * steps (required for manual commands)
-    * List: Actions to perform see [[Step Format | #step-format]] for more information
+    * **List**: Actions to perform see [[Step Format | #step-format]] for more information
 * name 
-    * String: Recipe Name. Used when saving to tool, so make sure not to use a duplicate name, or recipes will be over-written.
+    * **String**: Recipe Name. Used when saving to tool, so make sure not to use a duplicate name, or recipes will be over-written.
 * recipeType
-    * String: Can be 'advanced' or 'basic', but should only use advanced since basic recipes are processed by the GUI, and so have different formats not described here. 
+    * **String**: Can be 'advanced' or 'basic', but should only use advanced since basic recipes are processed by the GUI, and so have different formats not described here. 
 * toolType
-    * String: Use 'spin' for Spin Coater and 'thermal' for bake/chill plate. 
+    * **String**: Use 'spin' for Spin Coater and 'thermal' for bake/chill plate. 
 * tolerances
-    * List: Values that will create warnings if exceeded, and can be used to abort the recipe if conditions leave specified range. See [[#tolerances]] for more information.
+    * **List**: Values that will create warnings if exceeded, and can be used to abort the recipe if conditions leave specified range. See [[#tolerances]] for more information.
 * preconditions
-    * List: Values that must be satisfied before the recipe will begin. See [[#preconditions]] for more information.
+    * **List**: Values that must be satisfied before the recipe will begin. See [[#preconditions]] for more information.
 * notes
-    * String: Recipes Notes, mostly for GUI display.
+    * **String**: Recipes Notes, mostly for GUI display.
 * schema
-    * String: Internal tracking of recipe version, currently 'v2' is the only used value
+    * **String**: Internal tracking of recipe version, currently 'v2' is the only used value
 
 
 
@@ -37,19 +37,19 @@ These primitives are present on all Apogee tools. Refer to [General Controls](ht
     * Ends a loop. In addition to the primitive, the parameters key must contain a key 'count' with the value being an integer for how many times to loop.
 * prompt
     * Tools for pausing the recipe with a prompt that must be cleared. Entire listing in the promptModules key of the GeneralControls.json
-    * command: userNofications
-    * action: userAcknowledge
-    * parameters: body and title
+    * **command**: userNofications
+    * **action**: userAcknowledge
+    * **parameters**: body and title
 * delay
     * Causing the recipe to wait for a specified time. Entire listing in the delayModules key of the GeneralControls.json
-    * command: fixedTime
-    * action: delay
-    * parameters: time
+    * **command**: fixedTime
+    * **action**: delay
+    * **parameters**: time
 * notify <br>
     * Allows for sending emails during a recipe. Entire listing in the notificationModules key of the GeneralControls.json
-    * command: systemNotifications
-    * action: sendEmail
-    * parameters: to, subject, body
+    * **command**: systemNotifications
+    * **action**: sendEmail
+    * **parameters**: to, subject, body
 
 # Reading Control Jsons
 Each Apogee tool has a set of actions available under the "commands" primitive. A full list of commands for each tool type is available in this repository. The general breakdown is each module will have a "name" key which will be used as the step "command" key. There will also be a "supportedActions" key, which will contain several keys that can be used as the "action" of a step.<br>
