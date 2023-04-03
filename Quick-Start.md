@@ -83,14 +83,14 @@ payload={
 postResponse = httpSess.post(ip + '/api/control/manual',json=payload) 
 time.sleep(2) # wait a little bit
 response = httpSess.get(ip + '/api/control/query') # get the current process state
-responseJson = r.json() # convert to python dictionary
+responseJson = response.json() # convert to python dictionary
 
 while(responseJson['processState'] == 'running'):
     # Print approximate time remaining
     print("Process Running, Time Remaining is " + str(responseJson['timeRemaining']))
     time.sleep(5) #wait a few seconds
     response = httpSess.get(ip + '/api/control/query') # Get a fresh status packet.
-    responseJson = r.json()
+    responseJson = response.json()
 print("Process Done")
 ```
 # Step 4 Running A Recipe Saved On The Tool
