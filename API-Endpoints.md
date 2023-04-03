@@ -183,21 +183,21 @@ This endpoint returns a log file in the specified format.<br>
 **Endpoint**: /api/logging/download<br>
 **Request Type**: GET<br>
 **Required Permission**: logged in with Log Exporting permissions<br>
-**Required Submission Data**: timestamp = iso8601 date format of the log, aka the second element in the log records retrieved by [query](#query), format = format to download, generally '.json' or .'xlsx'<br>
+**Required Submission Data**: timestamp = iso8601 date format of the log, aka the second element in the log records retrieved by [query](#query), format = format to download, generally 'json' or 'xlsx'<br>
 
 ## downloadAll
 This endpoint returns a zip file with all logs in the specified format.<br>
 **Endpoint**: /api/logging/downloadAll<br>
 **Request Type**: GET<br>
 **Required Permission**: logged in with Log Exporting permissions<br>
-**Required Submission Data**: format = format to download, generally '.json' or .'xlsx'<br>
+**Required Submission Data**: format = format to download, generally 'json' or 'xlsx'<br>
 
 ## downloadDay
 This endpoint returns a zip file with all logs from a day in the specified format.<br>
 **Endpoint**: /api/logging/downloadDay<br>
 **Request Type**: GET<br>
 **Required Permission**: logged in with Log Exporting permissions<br>
-**Required Submission Data**: timestamp = "MM/DD/YYYY hh:mm" formatted date, format = format to download, generally '.json' or .'xlsx'<br>
+**Required Submission Data**: timestamp = "MM/DD/YYYY hh:mm" formatted date, format = format to download, generally 'json' or 'xlsx'<br>
 
 ## screenshot
 This endpoint captures the current local display and returns it as a png file. <br>
