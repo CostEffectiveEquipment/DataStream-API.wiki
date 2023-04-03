@@ -30,7 +30,7 @@ There is a set of recipe steps that are available to all Apogee tools, namely th
 If more examples of how to create recipes are desired, we recommend creating several recipes using the Apogee GUI, then downloading the advanced recipe, and examining the format. <br>
 
 ## Universal Controls
-These primitives are present on all Apogee tools. 
+These primitives are present on all Apogee tools. Refer to [General Controls](https://github.com/CostEffectiveEquipment/DataStream-API/blob/main/Controls/GeneralControls.json) for more information.
 * startLoop
     * Beings a loop. Only requires the primitive. Note that loops within loops are not supported.
 * endLoop
