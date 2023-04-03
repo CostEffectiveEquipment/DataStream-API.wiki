@@ -105,7 +105,7 @@ A shouldNotInclude tolerance means to generate a warning/error if the given valu
 ## Spin Coater Indications 
 Refer to [Spin Coater Indications](https://github.com/CostEffectiveEquipment/DataStream-API/blob/main/Indications/Spin%20Coater%20Indications.json) for indications. 
 ## Bake Plate Indications
-Refer to [Bake Plate Indications](https://github.com/CostEffectiveEquipment/DataStream-API/blob/main/Indications/Bake%20Plate%20Indications.json) for indications) for indications. 
+Refer to [Bake Plate Indications](https://github.com/CostEffectiveEquipment/DataStream-API/blob/main/Indications/Bake%20Plate%20Indications.json) for indications. 
 
 ## Example Packet
 ```
