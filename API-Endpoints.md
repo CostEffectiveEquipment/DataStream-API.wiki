@@ -4,7 +4,7 @@ When trying to debug programs using this API, we recommend using a browser with 
 When doing error checking, it is worth noting that most of our endpoints redirect to the login page if permissions for your session aren't sufficient (or you aren't logged in). In some cases it may not be sufficient to simply check the status code for 200 for success, especially if your library automatically redirects. 
 
 # Authentication API 
-How to log in, post a json named 'data' with username and password keys to /auth/login<br>
+This API handles user authentication, and using the session cookie provided by logging in is required to access most of the other tool functions. To log in, post a json named 'data' with username and password keys to /auth/login<br>
 ## Login
 Logs in the the specified user. Will return a 403 response code if login fails.<br>
 **Endpoint**: /auth/login<br>
