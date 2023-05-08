@@ -123,40 +123,40 @@ This endpoint downloads all recipes on the tool, as a zip file.<br>
 **Required Permission**: logged in<br>
 **Required Submission Data**: None<br>
 
-# User API
+# Users API
 This API handles user accounts.
 
 ## profile
 This endpoint allows for the currently logged in user to edit their email, phone number/carrier, and password.<br>
-**Endpoint**: /api/user/profile<br>
+**Endpoint**: /api/users/profile<br>
 **Request Type**: POST<br>
 **Required Permission**: logged in<br>
 **Required Submission Data**: json = {current user profile with edited values (see [[User Profiles]] for formatting details)}<br>
 
 ## list
 This endpoint returns a list of all user profiles.<br>
-**Endpoint**: /api/user/list<br>
+**Endpoint**: /api/users/list<br>
 **Request Type**: GET<br>
 **Required Permission**: logged in with User Admin permissions<br>
 **Required Submission Data**: None<br>
 
 ## create
 This endpoint allows for a new user to be created.<br>
-**Endpoint**: /api/user/create<br>
+**Endpoint**: /api/users/create<br>
 **Request Type**: POST<br>
 **Required Permission**: logged in with User Admin permissions<br>
 **Required Submission Data**: json = {user profile (see [[User Profiles]] for formatting details)}<br>
 
 ## update
 This endpoint allows for a user profile to be updated.<br>
-**Endpoint**: /api/user/update<br>
+**Endpoint**: /api/users/update<br>
 **Request Type**: POST<br>
 **Required Permission**: logged in with User Admin permissions<br>
 **Required Submission Data**: json = {user profile (see [[User Profiles]] for formatting details)}<br>
 
 ## delete
 This endpoint allows for a user profile to be deleted.<br>
-**Endpoint**: /api/user/delete<br>
+**Endpoint**: /api/users/delete<br>
 **Request Type**: DELETE<br>
 **Required Permission**: logged in with User Admin permissions<br>
 **Required Submission Data**: username = name of account to be deleted<br>
