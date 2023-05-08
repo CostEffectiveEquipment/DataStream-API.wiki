@@ -4,7 +4,7 @@ Our recommended way to create a recipe is to use our tool's GUI to create an adv
 * type (required for manual commands)
     * **String**: Should be 'recipe' or 'manual'. Its preferred to use 'recipe' in recipes and 'manual' in manual commands, but either function in both cases. Manual types will not generate logs, while recipe types will.
 * steps (required for manual commands)
-    * **List**: Actions to perform see [[Step Format | #step-format]] for more information
+    * **List**: Actions to perform see [Step Format](#Step-Format) for more information
 * name 
     * **String**: Recipe Name. Used when saving to tool, so make sure not to use a duplicate name, or recipes will be over-written.
 * recipeType
@@ -12,9 +12,9 @@ Our recommended way to create a recipe is to use our tool's GUI to create an adv
 * toolType
     * **String**: Use 'spin' for Spin Coater and 'thermal' for bake/chill plate. 
 * tolerances
-    * **List**: Values that will create warnings if exceeded, and can be used to abort the recipe if conditions leave specified range. See [[#tolerances]] for more information.
+    * **List**: Values that will create warnings if exceeded, and can be used to abort the recipe if conditions leave specified range. See [Tolerances](#Tolerances) for more information.
 * preconditions
-    * **List**: Values that must be satisfied before the recipe will begin. See [[#preconditions]] for more information.
+    * **List**: Values that must be satisfied before the recipe will begin. See [Preconditions](#Preconditions) for more information.
 * notes
     * **String**: Recipes Notes, mostly for GUI display.
 * schema
@@ -133,3 +133,11 @@ Refer to [Bake Controls](https://github.com/CostEffectiveEquipment/DataStream-AP
 
 ## Spin Controls
 Refer to [Spin Controls](https://github.com/CostEffectiveEquipment/DataStream-API/blob/main/Controls/SpinControls.json) for a list of Spin Controls.
+
+# Tolerances
+Tolerances are limits on an indication that can provide warnings, or abort a recipe if conditions get out of range. An [Indication](#https://github.com/CostEffectiveEquipment/DataStream-API/tree/main/Indications) supports having a tolerance if the "settings" key has the parameter "availableAsRuntimeCondition" set as true. 
+
+To set Tolerances in a recipe step, the key "tolerances" must contain a list of indications of which each item in the list has the indication name, the type of tolerance to be set, and a list of parameters noting the ranges of the tolerance.
+
+# Preconditions
+Preconditions are ranges that indications must be within before a recipe will begin running. An [Indication](#https://github.com/CostEffectiveEquipment/DataStream-API/tree/main/Indications) supports having a precondition if the "settings" key has the parameter "availableAsPrecondition" set as true. 
