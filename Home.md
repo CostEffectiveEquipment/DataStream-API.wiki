@@ -17,7 +17,7 @@ Our API is designed to be flexible and customizable, enabling tailored integrati
 
 ***
 
-All Cee® Apogee™ tools are equipped with DataStream™ Technology providing HTTP endpoints for remote management of the tool. This repository provides documentation of the endpoints needed to monitor and control a tool and examples to help you get started.<br><br>
+All Cee® Apogee® tools are equipped with DataStream™ Technology providing HTTP endpoints for remote management of the tool. This repository provides documentation of the endpoints needed to monitor and control a tool and examples to help you get started.<br><br>
 To ensure you have access to the full set of commands, we recommend updating to version 6.4.0 or later.
 
 # Recommended References
