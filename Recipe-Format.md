@@ -23,14 +23,14 @@ Our recommended way to create a recipe is to use our tool's GUI to create an adv
 
 
 # Step Format
-Every step in an Apogee Recipe consists of a primitive, a control, and an action. Some actions require parameters to be specified as well, which will change how the action is performed. The primitive informs what type of action is being performed, the control is which part of the system is being accessed, and the action decides what that particular subsystem will do. <br>
+Every step in an Apogee® Recipe consists of a primitive, a control, and an action. Some actions require parameters to be specified as well, which will change how the action is performed. The primitive informs what type of action is being performed, the control is which part of the system is being accessed, and the action decides what that particular subsystem will do. <br>
 
-There is a set of recipe steps that are available to all Apogee tools, namely the notification, delay, system message, and loop primitives. Each tool also has its own set of recipe steps related to the hardware available under the command primitive. <br>
+There is a set of recipe steps that are available to all Apogee® tools, namely the notification, delay, system message, and loop primitives. Each tool also has its own set of recipe steps related to the hardware available under the command primitive. <br>
 
-If more examples of how to create recipes are desired, we recommend creating several recipes using the Apogee GUI, then downloading the advanced recipe, and examining the format. <br>
+If more examples of how to create recipes are desired, we recommend creating several recipes using the Apogee® GUI, then downloading the advanced recipe, and examining the format. <br>
 
 ## Universal Controls
-These primitives are present on all Apogee tools. Refer to [General Controls](https://github.com/CostEffectiveEquipment/DataStream-API/blob/main/Controls/GeneralControls.json) for more information.
+These primitives are present on all Apogee® tools. Refer to [General Controls](https://github.com/CostEffectiveEquipment/DataStream-API/blob/main/Controls/GeneralControls.json) for more information.
 * startLoop
     * Beings a loop. Only requires the primitive. Note that loops within loops are not supported.
 * endLoop
@@ -52,7 +52,7 @@ These primitives are present on all Apogee tools. Refer to [General Controls](ht
     * **parameters**: to, subject, body
 
 # Reading Control Jsons
-Each Apogee tool has a set of actions available under the "commands" primitive. A full list of commands for each tool type is available in this repository. The general breakdown is each module will have a "name" key which will be used as the step "command" key. There will also be a "supportedActions" key, which will contain several keys that can be used as the "action" of a step.<br>
+Each Apogee® tool has a set of actions available under the "commands" primitive. A full list of commands for each tool type is available in this repository. The general breakdown is each module will have a "name" key which will be used as the step "command" key. There will also be a "supportedActions" key, which will contain several keys that can be used as the "action" of a step.<br>
 
 Each of these will have a "parameters" key which are the parameters needed for that particular action, and indicates the acceptable values for that parameter. Note that the min and max values for some parameters may be different on your tool (example, a chill plate and bake plate will have different min and max temperatures). Below is an example from the Spin Controls json. <br>
 ## Example Control
